@@ -11,13 +11,14 @@ Google Slides offers a ton of functionality at your disposal:
 
 ### Getting started
 * [Crafting a presentation](https://github.com/dimitar-staneff/docu-2018/wiki/Crafting-a-presentation)
-* Customizing the theme
-* [Saving your changes](2)
+* [Customizing the theme](https://github.com/dimitar-staneff/docu-2018/wiki/Customizing-the-theme)
+* [Saving your changes](https://github.com/dimitar-staneff/docu-2018/wiki/Saving-your-changes)
 
 ### Creating your presentation
-* [Font options](3)
+* Inserting a slide
+* [Text options](https://github.com/dimitar-staneff/docu-2018/wiki/Text-options)
 * Inserting a text box
-* [Inserting a table](4)
+* [Inserting a table](https://github.com/dimitar-staneff/docu-2018/wiki/Inserting-a-table)
 * Inserting an image or video
 * Inserting WordArt
 * Inserting a line
@@ -25,7 +26,7 @@ Google Slides offers a ton of functionality at your disposal:
 
 ### Using your presentation
 * Sharing with others
-* [Exporting as a file](5)
+* [Exporting as a file](https://github.com/dimitar-staneff/docu-2018/wiki/Exporting-as-a-file)
 
 ### Advanced
 * Advanced formatting
