@@ -5,6 +5,8 @@ All the font options are accessed in the font menu, just below the main tool bar
 
 We have explained the text tools left-to-right.
 
+![](https://i.ibb.co/S7NppG8/Screenshot-2019-02-10-at-11-03-22.png)
+
 ## Colors & borders
 * Fill color
 * Border color
