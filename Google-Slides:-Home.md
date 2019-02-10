@@ -1,4 +1,4 @@
-# Google Drive: Slides
+# Google Slides: Home
 
 ## What am I reading?
 This is the "Slides" section of the Google Drive docs. Refer here if you're having any trouble using that part of Google Drive.
@@ -6,5 +6,35 @@ This is the "Slides" section of the Google Drive docs. Refer here if you're havi
 ## Who is this for?
 If you're a user with a Google account or a company which uses all of Google's products, this is for you.
 
-***
-![](https://cdn1.iconfinder.com/data/icons/company-identity/100/Google_2015_logo-128.png)
+## Table of contents
+Google Slides offers a ton of functionality at your disposal:
+
+### Getting started
+* [Crafting a presentation](1)
+* Customizing the theme
+* [Saving your changes](2)
+
+### Creating your presentation
+* [Font options](3)
+* Inserting a text box
+* [Inserting a table](4)
+* Inserting an image or video
+* Inserting WordArt
+* Inserting a line
+* Spellcheck
+
+### Using your presentation
+* Sharing with others
+* [Exporting as a file](5)
+
+### Advanced
+* Advanced formatting
+* Inserting special symbols
+* Inserting a bar chart
+* Inserting an area chart
+* Inserting a pie chart
+* Inserting a custom chart
+* Script Editor
+
+### Additional help
+Can't find what you're looking for? Feel free to call support at 555-123-45678 or email us at support@google.com.
