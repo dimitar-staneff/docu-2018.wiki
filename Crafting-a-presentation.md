@@ -1,9 +1,9 @@
 # Crafting a presentation
 Presentations are the major help when talking in front of an audience, presenting an idea or product. Google Slides is built with advice from popular entrepreneurs & business owners.
 
-1. Open Google Drive and choose a folder from your drive or a folder you have "write" access to.
-2. On the top-left, click the "Create" button with the big plus sign.
-3. Choose "Google Slides".
+1. Open Google Drive and choose a folder from your drive or a folder you have "write" access to
+2. On the top-left, click the "Create" button with the big plus sign
+3. Choose "Google Slides"
 
 ## Tool bar
 On the top, you will see the tool bar, which contains almost all options & functionality of Google Slides, as well as the slideshow controls.
