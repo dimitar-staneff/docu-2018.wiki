@@ -3,6 +3,8 @@
 ## What am I reading?
 This is the "Slides" section of the Google docs. Refer here if you're having any trouble using that part of Google Drive.
 
+![](http://www.statistics24.com/images/piechart1.png)
+
 ## Who is this for?
 If you're a user with a Google account or a company which uses all of Google's products, this is for you.
 
