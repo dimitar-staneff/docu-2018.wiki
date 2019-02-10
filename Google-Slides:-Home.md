@@ -10,7 +10,7 @@ If you're a user with a Google account or a company which uses all of Google's p
 Google Slides offers a ton of functionality at your disposal:
 
 ### Getting started
-* [Crafting a presentation](1)
+* [Crafting a presentation](https://github.com/dimitar-staneff/docu-2018/wiki/Crafting-a-presentation)
 * Customizing the theme
 * [Saving your changes](2)
 
